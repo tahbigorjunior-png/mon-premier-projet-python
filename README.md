@@ -1,4 +1,4 @@
-# mon-premier-projet-python.
+# Mon-premier-projet-python.
 Bienvenue sur mon premier repository GitHub !
 ## A propos de moi
 Je suis un étudiant passionné par les sciences, les mathématique et l'informatique.
